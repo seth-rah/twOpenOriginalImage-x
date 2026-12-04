@@ -1,6 +1,12 @@
+## This fork is deprecated
+
+Use **[Twitter Image Options](https://github.com/seth-rah/twitterImageOptions)** instead. To install it,
+open [the userscript](https://github.com/seth-rah/twitterImageOptions/releases/latest/download/twitter-image-options.user.js)
+with a userscript manager such as Violentmonkey or Tampermonkey.
+
 ## Twitter to X replace fork
 
-This is a fork of the original repository that replaces references from twitter.com to x.com 
+This was a fork of the original repository that replaced references from twitter.com to x.com.
 
 ## Original Readme
 
